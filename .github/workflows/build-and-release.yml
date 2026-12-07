@@ -182,7 +182,7 @@ jobs:
     - name: Set up Helm
       uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e # v5
       with:
-        version: '4.3.2'
+        version: '4.3.3'
 
     - name: Set up ORAS
       uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2.0.4
